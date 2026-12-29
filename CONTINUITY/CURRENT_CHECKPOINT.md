@@ -1,16 +1,11 @@
 # Current production checkpoint
-Updated from owner confirmation on 29 December 2026. Production status is owner-reported; do not treat this as independent visual/audio QC.
+Updated from owner report, 29 December 2026. Status reflects owner confirmation, not independent visual/audio QC.
 
-## Progress
-- Episode 1: scenes 1–12 completed; LOCKED against regeneration unless the owner explicitly reopens a target.
-- Episode 2: scenes 1–12 completed; LOCKED against regeneration unless the owner explicitly reopens a target. Owner reported Scene 9, Scene 10 and Scene 12 completed and proceeded through the intervening scene.
-- Total: 24 completed scenes, 12 minutes at the planned 30 seconds per scene. Actual render timing and final assembly have not been independently inspected.
-- Last completed clip: E02S12.
-- Next production target: E03S01 (Episode 3 Scene 1). Follow the exact Episode 3 Scene 1 canon and dialogue in Master Revisi 17 and Skill 4.5; do not infer the next story beat from this checkpoint.
-
-## Handoff and evidence
-- Expected last approved frame: START_FRAMES/E02S12_LAST_FRAME.png. It is NOT INCLUDED in the repository at the time of this update. Owner must provide the exact accepted ending PNG if needed for the next scene. If the ending frame contains the To Be Continued overlay or a canon transition, do not reproduce that overlay in the new scene; follow Master and ask for an approved usable continuity frame when required.
-- Verify current weapon, grip, damage, wounds, clothing, eyes, character positions, name-card history, arena, voice identity and job status against the accepted end-state and the exact E03S01 script; do not assume unseen details or carry forward old Episode 2 starting conditions.
-- Do not regenerate completed scenes; keep all original accepted clips.
-- PORTABLE_IMAGE_MODE remains default. Retrieve actual relevant images, fresh target-only Japanese dialogue/Indonesian subtitle audio, both Audio Locks, no video inputs, exactly 30 seconds standalone 16:9. No extension, previous_video, automatic retry, or unverified input binding.
-- No job generation is authorized merely by reading this repository. Owner specifies the actual target and approves any retry or revision.
+- Episode 1: 12 scenes completed per owner; keep accepted versions intact unless a specific revision is requested. Earlier E01S08–11 revision plans do not imply their completion.
+- Episode 2: 12 scenes completed per owner; keep accepted versions.
+- Episode 3: owner progressed through Scene 4 and reports Scene 5 successfully generated with the new method. Scenes 1–5 are owner-reported progress; no independent file/QC verification here. Preserve all accepted scenes; do not automatically reopen E03S05.
+- Next target: E03S06 **only on explicit owner instruction**. Follow exact canon/dialogue Master 18 (Bagian D), Skill 4.6. Do not use E03S05 dialogue or staging as E03S06 script.
+- E03S05 reported outcome: fresh standalone 30,000 seconds, 1280×720 16:9; Jin adult relative to Kairn, Baro at edge and present at end, Kairn chain attached to cuffs, standoff, aura OFF/no strike; four JP dialogs, fresh scene audio, raw no burnt text, ID subtitles and Kairn debut card post-only (~12.5–15s). Details are owner-reported; verify from actual anchor/audio and naskah, not assumptions.
+- Expected actual ending PNG: START_FRAMES/E03S05_LAST_FRAME.png. **Not in repository** when updating. Owner supplies exact approved PNG; do not recreate from old samples, use failed render, or request MP4 upload if PNG suffices. If overlay obscures frame, request approved clean equivalent from same actual frame.
+- Record actual state (hands/weapon/grip, chain, cuff, wounds, outfit, eye color, posture, relative scale, arena positions, name-card ledger, and established voice description). Kairn's debut card is reported already displayed in E03S05; do not re-display in subsequent scenes if that version is accepted.
+- Read-only repo access + actual image binding; default PORTABLE_IMAGE_MODE 0 video inputs, fresh job, 30 seconds 16:9, no extension/previous_video/no auto retry. Both audio locks, target-only audio sheet, adult scale lock, clean plate then post-only overlays, one-second QC + full playback. No unauthorized new scene/job by reading this repository.
