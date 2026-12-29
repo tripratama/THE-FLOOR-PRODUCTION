@@ -1,0 +1,41 @@
+# THE FLOOR — Production Hub (public edition)
+
+Source of truth for production on Muse. This repository contains the original project documents and official visual references; it is not a video generation service, not a model, and is shared publicly at the owner’s request; no extra license is granted.
+
+## 1. Read these files first
+
+- [Master Produksi Terpadu — Revisi 17](MASTER/THE_FLOOR_MASTER_PRODUKSI_TERPADU.md) — full canon, script, production locks, and technical rules.
+- [Skill Video Production — Revisi 4.5](MASTER/Skill%20THE%20FLOOR%20Video%20Production.md) — operational rules.
+- [Visual Reference Pack guide](VISUAL_REFERENCE_PACK/00_README_UPLOAD_MUSE.md) — asset provenance, visual roles and scene workflow.
+- [Scene handoff template](CONTINUITY/01_SCENE_HANDOFF_TEMPLATE.md) — copy and update after each accepted scene.
+- [Current production checkpoint](CONTINUITY/CURRENT_CHECKPOINT.md) — historical snapshot; verify against the owner's newest instructions before any generation.
+- [Start frames](START_FRAMES/README.md) — exact last decoded frame from an approved prior clip, never an invented stand-in.
+- [Access test](ACCESS_TEST.md) — read-only proof of access. Do not generate any clip during the test.
+
+Master/Skill files are preserved byte-for-byte. This public repository reorganizes the expanded Visual Reference Pack and adds navigation/test/handoff instructions; two third-party visual study sheets have been replaced by original text-only technique notes, without changing the source Master/Skill. Master and confirmed latest user instructions remain authoritative.
+
+## 2. Visual Reference Pack
+All images are under VISUAL_REFERENCE_PACK/. For the current Jin/Brakka fight:
+- CHARACTER_REFERENCE.jpg — official main character identity.
+- VILLAIN_REFERENCE_FLOOR_01-05.jpg — relevant villain identities.
+- GRAPHIC_REFERENCE.jpg — Episode 1 Scene 6 graphic style.
+- WEAPON_REFERENCE.jpg — historical weapon example only; actual accepted frame + canon define weapon geometry.
+- COMBAT_REFERENCE_STUDY_ONLY.md and BATTLE_SKILL_REFERENCE_STUDY_ONLY.md — public text-only study notes in place of the two private study images. Do not copy distinctive designs/shots/audio. Treat the equivalent JPG paths in Master/Skill/guide as local-only assets; the text notes fulfill their study role here.
+- CINEMATIC_CAMERA_REFERENCE.jpg — camera technique study.
+- FAMILY_REFERENCE_RAI_MIRA.jpg, KARA_REFERENCE.jpg, VILLAIN_REFERENCE_FLOOR_06-10.jpg — load only if relevant to target.
+- LOGO_THE_FLOOR.png — official overlay asset during post-production, not mandatory generator input.
+
+The nine original THE FLOOR image assets in this public pack are unchanged from the supplied ZIP. Two third-party study-image sheets are not published; notes substitute for them. No videos, audio, character redesigns or copyrighted soundtrack files are included. The story and original visual assets are public at the owner’s explicit request. Do not infer a license to reuse them; keep private-source study files, credentials and any sensitive production material out of this public repository.
+
+## 3. Workflow for each Muse account
+
+1. Use authorized repository read access; no passwords, secrets, or tokens in prompts, files, or commit history. Read current branch/commit, verify real file content and locally accessible image bytes. If access fails, stop and report; do not pretend to have read the repo.
+2. Confirm target, prior accepted clip, actual PNG, continuity state and any pending job. Update the handoff only with verified facts. Do not overwrite or reopen LOCKED scenes.
+3. Default PORTABLE_IMAGE_MODE: actual prior-end PNG + relevant official character/graphic references only when supported. No video input. Study sheets and text are planning material, not automatic generator attachments. A GitHub link alone does not establish that an image is bound to a generator; the Muse app must retrieve the real image and attach it in the supported input field. If unable, report what needs manual upload.
+4. Use 30 seconds standalone, 16:9; no extension, previous_video, timeline shortening, or automatic retry. Apply both audio locks, voice identity channel or user-approved alternative, fresh target Japanese dialog and Indonesian subtitles. Follow all Master/Skill constraints, including weapon topology, damage, aura, canon and camera.
+5. After accepted clip, save new exact ending PNG in START_FRAMES/ and update CONTINUITY/ with current handoff and confirmation. Keep prior accepted PNGs and status history. Repository read access is sufficient for Muse; owner controls writes.
+6. Do not put API keys, tokens, passwords or private voice identity sample files in GitHub. This repository is public by owner choice; Muse may use read-only public access if supported. Do not grant write access or publish secrets simply to pass a test.
+
+## 4. Versioning
+
+The initial import is Master Revisi 17 + Skill 4.5 + Visual Reference Pack V1. Update these files only on explicit approved revisions. Use meaningful commit messages. Keep 30 seconds per scene. No generation during GitHub access verification.
