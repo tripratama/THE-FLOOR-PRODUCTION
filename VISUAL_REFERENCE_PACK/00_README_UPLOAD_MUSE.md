@@ -1,3 +1,12 @@
+## Latest owner-supplied official assets
+- **VILLAIN_REFERENCE_FLOOR_06-10.webp** — latest user-provided villain sheet: Veyk (6), Mordak (7), Nox (8), Sylvara and Silas (9), Gazan (10). The existing JPG is a compatibility copy; prefer the new WEBP when supported, not a competing design.
+- **FAMILY_REFERENCE_RAI_MIRA.webp** — latest user-provided Rai (Jin's father) and Mira (Jin's mother) sheet. Existing JPG remains a compatibility copy.
+- **TITLE_EPISODE_01_MALAM_DESA_TERBAKAR.webp** — official user-provided Episode 1 title card. For editing/overlay only, use the Episode 1 text only in Episode 1. Keep LOGO_THE_FLOOR.png as the generic logo for other episodes. Do not bind the title artwork as a character or continuity reference.
+
+All three new WebP files are unmodified. Existing images, Master 17, Skill 4.5 and canon remain unchanged.
+
+---
+
 # PUBLIC EDITION NOTE (repository only)
 The two third-party study image files COMBAT_REFERENCE_STUDY_ONLY.jpg and BATTLE_SKILL_REFERENCE_STUDY_ONLY.jpg are not redistributed here. Use the corresponding .md text-only cue files in this public pack instead. The following original guide is otherwise unchanged; mentions of those JPG files refer to the owner’s private/local study materials, not files to fetch from this public repository. Do not request those JPEGs for public-mode production. Other nine image assets are unchanged. Repository folders supersede ZIP placement only, not Master/Skill production rules.
 

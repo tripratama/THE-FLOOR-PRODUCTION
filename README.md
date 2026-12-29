@@ -22,10 +22,10 @@ All images are under VISUAL_REFERENCE_PACK/. For the current Jin/Brakka fight:
 - WEAPON_REFERENCE.jpg — historical weapon example only; actual accepted frame + canon define weapon geometry.
 - COMBAT_REFERENCE_STUDY_ONLY.md and BATTLE_SKILL_REFERENCE_STUDY_ONLY.md — public text-only study notes in place of the two private study images. Do not copy distinctive designs/shots/audio. Treat the equivalent JPG paths in Master/Skill/guide as local-only assets; the text notes fulfill their study role here.
 - CINEMATIC_CAMERA_REFERENCE.jpg — camera technique study.
-- FAMILY_REFERENCE_RAI_MIRA.jpg, KARA_REFERENCE.jpg, VILLAIN_REFERENCE_FLOOR_06-10.jpg — load only if relevant to target.
-- LOGO_THE_FLOOR.png — official overlay asset during post-production, not mandatory generator input.
+- FAMILY_REFERENCE_RAI_MIRA.webp and VILLAIN_REFERENCE_FLOOR_06-10.webp — owner-supplied official latest sheets: Rai/Mira, and Veyk/Mordak/Nox/Sylvara/Silas/Gazan (floors 6–10; floor 9 has two guardians). Original JPG copies remain compatibility references, not alternative designs. KARA_REFERENCE.jpg — load only if relevant to target.
+- LOGO_THE_FLOOR.png — generic official overlay asset during post-production, not mandatory generator input. TITLE_EPISODE_01_MALAM_DESA_TERBAKAR.webp — owner-supplied official E01 title card; do not reuse its Episode 1 text in another episode.
 
-The nine original THE FLOOR image assets in this public pack are unchanged from the supplied ZIP. Two third-party study-image sheets are not published; notes substitute for them. No videos, audio, character redesigns or copyrighted soundtrack files are included. The story and original visual assets are public at the owner’s explicit request. Do not infer a license to reuse them; keep private-source study files, credentials and any sensitive production material out of this public repository.
+The nine original THE FLOOR image assets from the initial public pack remain unchanged. Three later owner-supplied WEBP images (villains floors 6–10, Rai/Mira, and Episode 1 title card) are also preserved byte-for-byte. Two third-party study-image sheets are not published; notes substitute for them. No videos, audio, character redesigns or copyrighted soundtrack files are included. The story and original visual assets are public at the owner’s explicit request. Do not infer a license to reuse them; keep private-source study files, credentials and any sensitive production material out of this public repository.
 
 ## 3. Workflow for each Muse account
 
