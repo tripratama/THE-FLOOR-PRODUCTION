@@ -1,5 +1,5 @@
 # THE FLOOR — HANDOFF LEDGER (isi ulang setiap klip diterima)
-Master 18 + Skill 4.6 | PORTABLE_IMAGE_MODE default
+Master 18.1 + Skill 4.6.1 | PORTABLE_IMAGE_MODE default
 
 Jangan isi berdasarkan dugaan. Konfirmasi data penting lewat PNG aktual, naskah, user atau akun sumber; untuk informasi tidak tersedia tulis UNVERIFIED. Ini bukan prompt audio lama dan bukan file scene baru. Jangan memasukkan password/token.
 
@@ -9,8 +9,9 @@ Jangan isi berdasarkan dugaan. Konfirmasi data penting lewat PNG aktual, naskah,
 - Klip terakhir disetujui: [ ] | versi/tanggal konfirmasi: [ ]
 - Scene LOCKED: [ ] | scene ditolak/jangan pakai: [ ]
 - Nama file PNG start frame: [ ] | sumber aktual + versi: [ ] | exact last decoded frame?: [ ]
+- Jika lightweight: source PNG + JPG turunan (dimensi, ukuran byte dan cek detail), composite resmi dua karakter/no text + rasio, Scene 6 graphic; tepat 3 visual bindings/nama/role; fresh project ID dan status terminal job sebelumnya + izin retry: [ ]
 - Close-up PNG senjata dari sumber yang sama bila perlu: [ ]
-- Mode: PORTABLE_IMAGE_MODE (0 input video) / VIDEO_REFERENCE_MODE hanya atas pilihan eksplisit user.
+- Mode: PORTABLE_IMAGE_MODE (0 video, default) / LIGHTWEIGHT_3_IMAGE_MODE (fallback eksplisit, tepat 3 gambar, 0 video, 720p) / VIDEO_REFERENCE_MODE hanya atas pilihan eksplisit user.
 - Karakter aktif / identitas sheet: [ ]
 - Awal: posisi, pose, arah pandang, orientasi kamera, posisi karakter satu sama lain: [ ]
 - Crop full-body resmi/pasangan skala/villain, role dan actual binding; anchor standoff opsional, rasio tinggi/proyeksi sesuai canon: [ ]
@@ -34,6 +35,7 @@ Jangan isi berdasarkan dugaan. Konfirmasi data penting lewat PNG aktual, naskah,
 - Raw clean plate tidak mengandung baked text / no blur band; file final overlay post-only, cue JP aktual dan Indonesia, debut ledger/slot: [ ]
 - Contact sheet raw/final 0..29d + last decoded frame + key beats; full playback/audio, actual metadata final, evidence timestamp: [ ]
 - QC 30s/16:9, motion/kamera, kontak, weapon geometry (awal–tengah–akhir/cut), damage, voice/dialog/subtitle, lock (timestamp bukti): [ ]
-- Persetujuan pengguna / status LOCKED atau masalah: [ ]
+- QC segmentasi ucapan aktual (timestamp, speaker, jumlah/urutan baris dialog JP sesuai naskah, repeat/old audio, caption timing); detail PASS/FAIL/UNVERIFIED, ringkasan PASS/PARTIAL/UNVERIFIED atau FAIL material: [ ]
+- Persetujuan pengguna / status LOCKED atau masalah (PARTIAL bukan LOCKED atau preflight PASS): [ ]
 
 Setelah klip disetujui, update ledger dan ekstrak PNG akhir baru. Jangan reset namacard, state cerita atau senjata saat pindah akun; jangan submit job ganda, buka scene LOCKED, atau mengambil PNG dari klip gagal/pending. Jangan menyatakan QC dari gambar saja.
