@@ -2,7 +2,7 @@
 
 A successful test must read actual text files and retrieve actual visual bytes using authorized access, not simply recognize a GitHub URL or see folder names.
 
-Challenge marker: TF-VERIF-181-461-3IMG-6D21
+Challenge marker: TF-VERIF-1811-462-3IMG-75AC
 
 - Open the current README and this file; report challenge marker exactly.
 - Verify revision header of Master and Skill and locate Episode 3 Scene 6 in the full Master.

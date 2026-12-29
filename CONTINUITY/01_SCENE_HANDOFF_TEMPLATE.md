@@ -1,5 +1,5 @@
 # THE FLOOR — HANDOFF LEDGER (isi ulang setiap klip diterima)
-Master 18.1 + Skill 4.6.1 | PORTABLE_IMAGE_MODE default
+Master 18.1.1 + Skill 4.6.2 | PORTABLE_IMAGE_MODE default
 
 Jangan isi berdasarkan dugaan. Konfirmasi data penting lewat PNG aktual, naskah, user atau akun sumber; untuk informasi tidak tersedia tulis UNVERIFIED. Ini bukan prompt audio lama dan bukan file scene baru. Jangan memasukkan password/token.
 

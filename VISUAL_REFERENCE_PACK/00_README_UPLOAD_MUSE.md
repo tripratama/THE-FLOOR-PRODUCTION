@@ -3,7 +3,7 @@
 - **FAMILY_REFERENCE_RAI_MIRA.webp** — latest user-provided Rai (Jin's father) and Mira (Jin's mother) sheet. Existing JPG remains a compatibility copy.
 - **TITLE_EPISODE_01_MALAM_DESA_TERBAKAR.webp** — official user-provided Episode 1 title card. For editing/overlay only, use the Episode 1 text only in Episode 1. Keep LOGO_THE_FLOOR.png as the generic logo for other episodes. Do not bind the title artwork as a character or continuity reference.
 
-All three new WebP files are unmodified. Existing images and canon remain unchanged; active Master 18.1 and Skill 4.6.1 update the production method.
+All three new WebP files are unmodified. Existing images and canon remain unchanged; active Master 18.1.1 and Skill 4.6.2 update the production method.
 
 ---
 
@@ -13,7 +13,7 @@ The two third-party study image files COMBAT_REFERENCE_STUDY_ONLY.jpg and BATTLE
 ---
 
 # THE FLOOR — VISUAL REFERENCE PACK v1
-Untuk Master Produksi Terpadu Revisi 18.1 + Skill Video Production 4.6.1
+Untuk Master Produksi Terpadu Revisi 18.1.1 + Skill Video Production 4.6.2
 29 Desember 2026
 
 ## Tujuan
@@ -31,7 +31,7 @@ Pindah akun Muse tanpa upload ulang MP4 referensi, memakai gambar permanen + PNG
 Pilih hanya bila diinstruksikan/diizinkan pengguna, setelah status job sebelumnya terminal dan retry/kuota disetujui. Project video baru, no inherited failed context; dokumen/ledger tetap dipakai. Bind persis 3 gambar: prior accepted PNG-derived JPG (PNG asli tetap disimpan dan detail/dimensi tidak berubah), satu composite full-body dari dua karakter resmi yang relevan (baseline/rasio dewasa; tanpa teks, tanpa stretch), GRAPHIC_REFERENCE (Scene 6). Zero video, tidak lampirkan crop/PNG/jangkar keempat. Jika tiga gambar tidak cukup untuk state canon, STOP. Brief ringkas tetapi lengkap untuk target, exactly 30,000 detik 1280×720 16:9. No old audio, kedua Audio Locks, clean plate, overlay Indonesia/title/name card canon setelah generate. Visual contact sheet 1 detik + playback; segmentasikan dialog target per timestamp dan cek tiap baris tepat sekali sesuai naskah, bahasa, speaker, tidak ada duplikasi. PASS/FAIL/UNVERIFIED per item, PARTIAL bukan LOCKED atau gate PASS. Lihat Master A §3; metode bukan jaminan server dan tidak mengganti metode utama.
 
 ## Upload di akun Muse baru
-1. Master Produksi Terpadu revisi 18.1 dan Skill 4.6.
+1. Master Produksi Terpadu revisi 18.1.1 dan Skill 4.6.
 2. README ini + 01_SCENE_HANDOFF_TEMPLATE.md yang sudah diisi menurut klip diterima terakhir.
 3. CHARACTER_REFERENCE.jpg + sheet villain yang relevan, GRAPHIC_REFERENCE.jpg. Tambahkan keluarga/KARA hanya jika ada di target, logo untuk overlay sesuai jadwal.
 4. Untuk fight: WEAPON_REFERENCE.jpg sebagai contoh historis, COMBAT_REFERENCE_STUDY_ONLY.jpg dan BATTLE_SKILL_REFERENCE_STUDY_ONLY.jpg sebagai pelajaran teknik saja; CINEMATIC_CAMERA_REFERENCE.jpg sebagai arahan kamera. Jangan bind gambar study-only ke generator, jangan salin desain/footage/koreografi khas atau audio karya lain.
@@ -72,4 +72,4 @@ ffmpeg -i "E02S08_APPROVED.mp4" -map 0:v:0 -an -sn -dn -fps_mode passthrough -f 
 Gunakan nama keluaran baru, jangan timpa PNG yang sudah diterima. Command ini mendekode semua frame dan menyimpan frame terakhir sebagai gambar, tidak memodifikasi MP4. Alternatif: export frame terakhir dari video editor dan periksa bahwa frame benar-benar terakhir. Jika hitam/blank/tidak valid atau tidak memperlihatkan detail senjata, jangan redraw/reka; minta sumber/arahan atau close-up PNG tambahan dari klip yang sama. Simpan sumber dan ledger. Aset Scene 8 versi diterima belum tersedia saat menyusun pack ini; **PNG E02S08_LAST_FRAME.png tidak termasuk ZIP**, perlu diambil dari video final milik pengguna. Jangan mengambil frame kamera historis sebagai pengganti.
 
 ## Prompt ringkas saat pindah akun
-Ini kelanjutan THE FLOOR. Pelajari Master 18.1, Skill 4.6.1, Visual Reference Pack serta ledger aktif. Target hanya [E##S##]. Gunakan PORTABLE_IMAGE_MODE, exact start frame dari klip terakhir disetujui, grafik Scene 6, desain resmi, Absolute Weapon Geometry Lock, Cross-Account Continuity Lock, battle skill & cinematic camera sesuai naskah. Zero video inputs, jangan minta upload MP4 lama. Fresh target job, Audio Isolation Lock + Silent Reference Input Lock, dialog Jepang/subtitle Indonesia target saja. Voice identity khusus atau alternatif yang pengguna setujui; jangan salin track lama. No weapon morph, swap, repair or wound reset; action fast, readable. Gunakan targeted full-body crops dan adult scale, clean plate POST_ONLY overlay, QC 1 detik + playback penuh; verifikasi anchor, ledger, actual bindings, previous job state dan lock sebelum submit. Generate satu standalone 30 detik 16:9 tanpa extension/previous_video, no auto retry, no regenerate LOCKED. Jika gagal/UNVERIFIED, STOP dan laporkan.
+Ini kelanjutan THE FLOOR. Pelajari Master 18.1.1, Skill 4.6.2, Visual Reference Pack serta ledger aktif. Target hanya [E##S##]. Gunakan PORTABLE_IMAGE_MODE, exact start frame dari klip terakhir disetujui, grafik Scene 6, desain resmi, Absolute Weapon Geometry Lock, Cross-Account Continuity Lock, battle skill & cinematic camera sesuai naskah. Zero video inputs, jangan minta upload MP4 lama. Fresh target job, Audio Isolation Lock + Silent Reference Input Lock, dialog Jepang/subtitle Indonesia target saja. Voice identity khusus atau alternatif yang pengguna setujui; jangan salin track lama. No weapon morph, swap, repair or wound reset; action fast, readable. Gunakan targeted full-body crops dan adult scale, clean plate POST_ONLY overlay, QC 1 detik + playback penuh; verifikasi anchor, ledger, actual bindings, previous job state dan lock sebelum submit. Generate satu standalone 30 detik 16:9 tanpa extension/previous_video, no auto retry, no regenerate LOCKED. Jika gagal/UNVERIFIED, STOP dan laporkan.
