@@ -54,10 +54,31 @@ for p in ROOT.rglob("*"):
             if "://" in link or link.startswith("#"):continue
             path=urllib.parse.unquote(link.split("#")[0])
             if path: assert (p.parent/path).exists(), (p,link)
+# Primary method agreement checks (static; not render evidence).
+master=(ROOT/"MASTER/THE_FLOOR_MASTER_PRODUKSI_TERPADU.md").read_text()
+skill=(ROOT/"MASTER/Skill THE FLOOR Video Production.md").read_text()
+method=(ROOT/"MASTER/THE_FLOOR_METODE_GENERATE.md").read_text()
+for doc in [master,skill,method]:
+    for lock in ["PORTABLE_IMAGE_MODE","Lightweight 3-Image Fallback","Stickman Identity Lock","Targeted Reference Input Lock","Offscreen Speaker Lock","Audio Isolation Lock","Silent Reference Input Lock","Audio Loudness & Dialogue Clarity Lock","-14 LUFS","-1 dBTP","1280×720"]:
+        assert lock.lower() in doc.lower(), lock
+    assert "20.0.0" in doc and "6.0.0" in doc
+    assert "extension" in doc and "previous_video" in doc
+    assert "zero video" in doc.lower()
+    assert "E01S01" in doc and "OP01-A" in doc
+    assert "skin" in doc.lower() or "kulit" in doc.lower()
+    assert "30" in doc and "90" in doc
+assert "METODE UTAMA / SOP PRODUKSI ARC01" in method
+assert "metode utama, bukan opsi cadangan" in master
+assert "as primary method, not fallback" in skill
+assert "175" not in master and "1/6" not in master and "175" not in skill and "1/6" not in skill
+for p in [ROOT/"README.md",ROOT/"ACCESS_TEST.md",ROOT/"CONTINUITY/CURRENT_CHECKPOINT.md",ROOT/"CONTINUITY/01_SCENE_HANDOFF_TEMPLATE.md"]:
+    doc=p.read_text()
+    assert "20.0.0" in doc and "6.0.0" in doc,p
+    assert "19.0.1" not in doc and "5.0.1" not in doc,p
 with (ROOT/"ASSET_MANIFEST.tsv").open() as f:
     assets=list(csv.DictReader(f,delimiter="\t"))
 assert {r["path"] for r in assets} == {str(p.relative_to(ROOT)) for p in ROOT.rglob("*") if p.is_file() and p.name!="ASSET_MANIFEST.tsv"}
 for r in assets:
     b=(ROOT/r["path"]).read_bytes()
     assert len(b)==int(r["bytes"]) and hashlib.sha256(b).hexdigest()==r["sha256"],r["path"]
-print("PASS: exact V1.2 hash; 12 episodes; 144 scenes / 432 time windows; 377 JP-ID dialogues; 16 unique cards; 7 canonical skill calls; 11 cliffhangers + END OF ARC I; 3 opening clips; 147 NOT_STARTED rows; 9 guardian/support crops; internal links and manifest integrity.")
+print("PASS: exact V1.2 hash; 12 episodes; 144 scenes / 432 time windows; 377 JP-ID dialogues; 16 unique cards; 7 canonical skill calls; 11 cliffhangers + END OF ARC I; 3 opening clips; 147 initial status rows; 9 guardian/support crops; primary method and locks consistent in static checks; internal links and manifest integrity.")

@@ -1,4 +1,4 @@
 # Approved start frames — ARC01
-No approved ARC01 PNG here yet. For first story scene E01S01, use approved new anchor forest/design; no fictitious predecessor.
+No approved ARC01 PNG here yet. For first story scene E01S01 or OP01-A, use approved new anchor (only if target is explicitly requested); no fictitious predecessor. Primary SOP uses start frame as main anchor.
 For later story scene, use exact last decoded frame PNG of actual approved previous ARC01 clip. Store after approval under e.g. `START_FRAMES/ARC01/E01S01_LAST_FRAME.png`; record output version, date, exact source and sha256. S02 after opening uses end S01; next episode S01 uses previous S12. OP A first new anchor, B/C approved ending anchor where needed. Follow script cuts instead of forcing pose across montage. 
 If text blocks continuity, use approved clean version of same actual frame. Lightweight fallback permits JPG derived from this full anchor, no change of state or mirrored sides. No generated stand-in for missing previous clip; halt/ask owner if missing. Never take failed/pending/rejected/legacy frame. Only approved user-directed upload; no video/audio input to generator.
