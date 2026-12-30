@@ -1,15 +1,7 @@
-# Muse repository access verification
-
-A successful test must read actual text files and retrieve actual visual bytes using authorized access, not simply recognize a GitHub URL or see folder names.
-
-Challenge marker: TF-VERIF-1811-462-3IMG-75AC
-
-- Open the current README and this file; report challenge marker exactly.
-- Verify revision header of Master and Skill and locate Episode 3 Scene 6 in the full Master.
-- Locate Adult Proportion & Targeted Image Anchor Lock, Clean Plate Overlay Lock, Per-Second Evidence QC, and Lightweight 3-Image Fallback Lock; verify no generation during test.
-- Open CHARACTER_REFERENCE.jpg and GRAPHIC_REFERENCE.jpg from VISUAL_REFERENCE_PACK and report their actual image dimensions plus observed visual details. Compare local file hashes to ASSET_MANIFEST.tsv if supported.
-- Report whether the actual downloaded image can be bound to Muse generator fields without generating. Report separately if the platform permits only file reading, not actual binding.
-- Verify which exact start-frame file is present; if absent, say missing, not PASS.
-- Report branch and commit if available; do not invent IDs.
-- No generate, no job submissions, no retries, no writes, no secrets.
-- Report PASS/FAIL/UNVERIFIED per check and actionable missing requirement. Connection is not generation readiness.
+# Muse access test — ARC01
+Read-only. Jangan generate, retry, menginstal, push atau mengubah status.
+1. Buka README, Master 19.0.0, Skill 5.0.0, naskah lengkap V1.2, checkpoint, roster, reference pack dan manifest, handoff. Baca isi file, bukan hanya nama.
+2. Laporkan versi, jumlah scene/episode/lantai, last boss, tiga jurus+warna dan jadwal debut, urutan opening, target aktif dan status anchor. Pastikan tidak mengambil instruksi arsip lama. 
+3. Ambil gambar resmi yang sesuai target; laporkan URL/path actual, dimensi, role dan apakah bisa diikat generator sebagai gambar setelah izin, **tanpa submit job**. Jangan klaim akses hanya karena link ada.
+4. Jelaskan default portable image mode 0 video, preflight kedua audio lock, 30,000s 1280×720 16:9, clean plate + post overlay, fallback tepat tiga gambar (hanya izin, job terminal). Jika ada masalah, catat apa yang tidak terbaca, jangan paksa akses atau generate. 
+5. Checkpoint ARC01/E01S01 belum dibuat, anchor baru disetujui diperlukan. Jangan mengarang frame lama. Berhenti setelah hasil test.

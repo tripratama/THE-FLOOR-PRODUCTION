@@ -1,11 +1,9 @@
-# Current production checkpoint
-Updated from owner report, 29 December 2026. Status reflects owner confirmation, not independent visual/audio QC.
-
-- Episode 1: 12 scenes completed per owner; keep accepted versions intact unless a specific revision is requested. Earlier E01S08–11 revision plans do not imply their completion.
-- Episode 2: 12 scenes completed per owner; keep accepted versions.
-- Episode 3: owner progressed through Scene 4 and reports Scene 5 successfully generated with the new method. Scenes 1–5 are owner-reported progress; no independent file/QC verification here. Preserve all accepted scenes; do not automatically reopen E03S05.
-- Next target: E03S06 **only on explicit owner instruction**. Follow exact canon/dialogue Master 18.1.1 (Bagian D), Skill 4.6. Do not use E03S05 dialogue or staging as E03S06 script.
-- E03S05 reported outcome: fresh standalone 30,000 seconds, 1280×720 16:9; Jin adult relative to Kairn, Baro at edge and present at end, Kairn chain attached to cuffs, standoff, aura OFF/no strike; four JP dialogs, fresh scene audio, raw no burnt text, ID subtitles and Kairn debut card post-only (~12.5–15s). Details are owner-reported; verify from actual anchor/audio and naskah, not assumptions.
-- Expected actual ending PNG: START_FRAMES/E03S05_LAST_FRAME.png. **Not in repository** when updating. Owner supplies exact approved PNG; do not recreate from old samples, use failed render, or request MP4 upload if PNG suffices. If overlay obscures frame, request approved clean equivalent from same actual frame.
-- Record actual state (hands/weapon/grip, chain, cuff, wounds, outfit, eye color, posture, relative scale, arena positions, name-card ledger, and established voice description). Kairn's debut card is reported already displayed in E03S05; do not re-display in subsequent scenes if that version is accepted.
-- Read-only repo access + actual image binding; default PORTABLE_IMAGE_MODE 0 video inputs, fresh job, 30 seconds 16:9, no extension/previous_video/no auto retry. Both audio locks, target-only audio sheet, adult scale lock, clean plate then post-only overlays, one-second QC + full playback. No unauthorized new scene/job by reading this repository.
+# CURRENT CHECKPOINT — ARC01
+Updated 30 December 2026 after owner-authorized canon sync. Master 19.0.0 / Skill 5.0.0 / naskah V1.2.
+- **Active project:** ARC01 Menara Iblis remake, separate namespace, 12 episodes ×12 scenes. All story and opening clips NOT_STARTED (no new render/approval evidence supplied for this canon). See SCENE_STATUS.tsv.
+- **Next story target:** ARC01/E01S01 — “Tanda di pohon”, only on explicit owner instruction. Opening can be produced separately only on request. Do not auto generate any scene. 
+- **Predecessor:** none for ARC01/E01S01. Use approved new forest/character design anchor, not old E01/E03 frame. No actual approved ARC01 predecessor PNG currently in repo. Do not invent one. S01 shows Rai/KARA symbol, Jin voice offscreen, Rai debut card as written. No fight/skill/aura; Jin no wound, practice wooden sword at start of arc; Rai real steel identity. Do not add another scene's audio.
+- After owner approves E01S01, S02 uses its actual last frame, not OP. For S01 E02+, prior E S12, and otherwise previous same-E scene. Follow canon cut instructions. For OP B/C prior OP anchor where needed. No text baked into generator output; title/namecards post-only.
+- Current active namecard ledger empty, all three Jin skill powers not unlocked, injuries not yet occurred. Opening not produced/approved for this canon. Do not reuse previous opening as new 90s by default.
+- Legacy E01/E02 complete and E03S01–05 owner-reported prior progress preserved under archive commit/branch, not independently QC'd or counted into ARC01. Do not regenerate or delete accepted legacy clips. See LEGACY_ARCHIVE.md.
+- Only record new actual accepted clips, status and exact end frame when owner confirms; no automated GitHub change without authorization.

@@ -1,41 +1,24 @@
-# THE FLOOR — HANDOFF LEDGER (isi ulang setiap klip diterima)
-Master 18.1.1 + Skill 4.6.2 | PORTABLE_IMAGE_MODE default
-
-Jangan isi berdasarkan dugaan. Konfirmasi data penting lewat PNG aktual, naskah, user atau akun sumber; untuk informasi tidak tersedia tulis UNVERIFIED. Ini bukan prompt audio lama dan bukan file scene baru. Jangan memasukkan password/token.
-
-**Checkpoint aktif:** baca CURRENT_CHECKPOINT.md dan perintah terakhir pemilik; jangan menggunakan contoh historis untuk mengubah target.
-
-- Target episode + scene + revisi: [ ]
-- Klip terakhir disetujui: [ ] | versi/tanggal konfirmasi: [ ]
-- Scene LOCKED: [ ] | scene ditolak/jangan pakai: [ ]
-- Nama file PNG start frame: [ ] | sumber aktual + versi: [ ] | exact last decoded frame?: [ ]
-- Jika lightweight: source PNG + JPG turunan (dimensi, ukuran byte dan cek detail), composite resmi dua karakter/no text + rasio, Scene 6 graphic; tepat 3 visual bindings/nama/role; fresh project ID dan status terminal job sebelumnya + izin retry: [ ]
-- Close-up PNG senjata dari sumber yang sama bila perlu: [ ]
-- Mode: PORTABLE_IMAGE_MODE (0 video, default) / LIGHTWEIGHT_3_IMAGE_MODE (fallback eksplisit, tepat 3 gambar, 0 video, 720p) / VIDEO_REFERENCE_MODE hanya atas pilihan eksplisit user.
-- Karakter aktif / identitas sheet: [ ]
-- Awal: posisi, pose, arah pandang, orientasi kamera, posisi karakter satu sama lain: [ ]
-- Crop full-body resmi/pasangan skala/villain, role dan actual binding; anchor standoff opsional, rasio tinggi/proyeksi sesuai canon: [ ]
-- Mata, ekspresi, usia visual, kondisi fisik/stamina: [ ]
-- Luka/darah/scar, sisi tubuh anatomis (bukan sisi layar), baju/kerusakan: [ ]
-- Senjata per karakter: jumlah, kepemilikan, tangan/grip, bentuk/panjang/lebar/ujung, guard/hilt, patah/retak, sarung: [ ]
-- Arena ID, zona/landmark, lighting, damage lingkungan: [ ]
-- Skill sudah unlock dan hanya yang digunakan naskah target: [ ]
-- Aura ON/OFF fight saja, warna: [ ]
-- Name card yang SUDAH tampil (jangan ulang): [ ]
-- State akhir target yang diwajibkan naskah: [ ]
-- Dialog/subtitle/audio sheet HANYA target: [pembicara, JP, ID canon, timestamp, ekspresi, SFX, soundtrack original/otorisasi]
-- Voice channel khusus atau alternatif deskripsi yang sama (catat deskripsi aktual, persetujuan/fallback E03S05 bila relevan) yang disetujui pengguna: [ ] | QC voice setelah hasil: [ ]
-- Timeline target 00:00–00:30, camera/fight/VFX sesuai beat, judul/name card/ending sesuai jadwal: [ ]
-- Manifest actual job inputs (nama, peran, field, terikat/study-only/eksklusi): [ ]
-- Video input count=0 dan durasi/stream=N/A jika mode gambar; jika mode video: durasi & 0 audio/0 separate subtitle stream verified + no trim: [ ]
-- Fresh job + target audio only + no binding audio lama: [ ]
-- Job sebelumnya (ID/status aktual atau UNVERIFIED), retry permission bila diperlukan: [ ]
-- Gate sebelum kuota: PASS / FAIL / UNVERIFIED [ ]
-- Hasil baru (file/versi, ID job bila ada): [ ]
-- Raw clean plate tidak mengandung baked text / no blur band; file final overlay post-only, cue JP aktual dan Indonesia, debut ledger/slot: [ ]
-- Contact sheet raw/final 0..29d + last decoded frame + key beats; full playback/audio, actual metadata final, evidence timestamp: [ ]
-- QC 30s/16:9, motion/kamera, kontak, weapon geometry (awal–tengah–akhir/cut), damage, voice/dialog/subtitle, lock (timestamp bukti): [ ]
-- QC segmentasi ucapan aktual (timestamp, speaker, jumlah/urutan baris dialog JP sesuai naskah, repeat/old audio, caption timing); detail PASS/FAIL/UNVERIFIED, ringkasan PASS/PARTIAL/UNVERIFIED atau FAIL material: [ ]
-- Persetujuan pengguna / status LOCKED atau masalah (PARTIAL bukan LOCKED atau preflight PASS): [ ]
-
-Setelah klip disetujui, update ledger dan ekstrak PNG akhir baru. Jangan reset namacard, state cerita atau senjata saat pindah akun; jangan submit job ganda, buka scene LOCKED, atau mengambil PNG dari klip gagal/pending. Jangan menyatakan QC dari gambar saja.
+# ARC01 scene handoff ledger
+Master 19.0.0 / Skill 5.0.0 / naskah V1.2. Complete with actual evidence; UNVERIFIED if unavailable. No legacy frame/status. 
+- Target namespace/episode/scene/version: 
+- Owner explicit instruction/approval; previous status (LOCKED?):
+- Actual predecessor approved clip/file/version/date, exact last decoded PNG + sha256 (or approved E01S01 / OP01-A original anchor):
+- If OP/scene cut: source anchor role and intended camera/locus/time transition:
+- Start pose/layout/scale/orientation, active cast, appearance/eyes/expression/stamina:
+- Injuries/scars anatomical sides/blood/perban/clothing damage; environment landmarks/light/time/damage:
+- Weapon each: identity/owner/hand/grip/geometry/length/condition/fragments/scabbard; no reset:
+- Skills unlocked, used only by canon, palette/aura ON/OFF time:
+- Name cards actually shown ledger; planned overlay (JP lines not spoken twice):
+- Exact canon JP/ID lines, speaker/expression/time window; fresh SFX/music/ambience and voice fallback or supported separate voice identity:
+- Canon 00–10,10–20,20–30 timeline + camera/choreography/VFX/end state:
+- Actual bindings: assets/roles/fields, zero video, no extension/previous_video, no reused audio/subtitle; study-only exclusions:
+- Mode PORTABLE_IMAGE_MODE or approved LIGHTWEIGHT_3_IMAGE_MODE exactly 3 images (PNG-derived JPG or approved new anchor; official composite; graphic); fresh project/job, prior resolved status and retry permission:
+- Preflight PASS/FAIL/UNVERIFIED:
+- Render job id/status/output file/actual metadata, 30.000s 1280x720 16:9 target 24fps:
+- Raw clean plate / post overlay actual, no blur/old audio:
+- Contact sheet 0–29s and keyframes/last decoded frame; play whole visual/audio; QC evidence timestamps:
+- Actual speech segment count/order/timing/speaker/JP/ID, no repetition/old audio, lip sync, voice identity:
+- Visual continuity/camera/fight/weapon/scale/damage/skill/aura; PASS/PARTIAL/UNVERIFIED/FAIL with explanation:
+- Owner acceptance/date, LOCKED ONLY after approval; actual final PNG and updated state/ledger:
+- Next tentative target only on owner explicit instruction:
+Do not change repo/progress automatically, do not use previous failed/pending frame, do not substitute opening last frame for S02. If audio only fails, preserve accepted visual and seek targeted repair permission. 
