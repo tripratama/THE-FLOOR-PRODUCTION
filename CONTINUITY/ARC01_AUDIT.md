@@ -1,5 +1,5 @@
 # Arc 1 V1.2 — synchronization audit
-30 December 2026 · Master 19.0.0 / Skill 5.0.0. Scope static documents/assets, no video generation, audio takes or approval status inferred. 
+30 December 2026 · Master 19.0.1 / Skill 5.0.1. Scope static documents/assets, no video generation, audio takes or approval status inferred. 
 | Area | Result |
 |---|---|
 | Canon source | Exact original user-approved V1.2 snapshot SHA-256 bbf00eaead1a1c6804e93e8af6ed5c61c109b5d6ea7e027b38b2fcfb7b62ab71; historical draft header explicitly superseded for repo status, not story. |
@@ -10,5 +10,6 @@
 | Story consistency | Read V1.2 ledger, geography, control phases, character outcomes, no old progression in active master/skill. Physical weapon chain and injuries agree with V1.2; opening S02 anchor from current S01. No all-enemy kill requirement. |
 | Method compatibility | Default image-only and authorized 3-image fallback, full-video restriction historical only, no competing video-input directive. Both audio locks, unique scene audio + separate opening assembly exception, clean plate/post-only overlays, adult scale and weapon continuity, arena variation, cinematic camera/VFX, per-second QC and no auto retry all retained. |
 | Checkpoint | 147 rows NOT_STARTED for new rewrite; prior owner-reported progress archived, no generated or locked new clips; first target ARC01/E01S01 only on instruction. |
+| Audio loudness patch | Added Audio Loudness & Dialogue Clarity Lock to Master and Skill plus handoff QC; target -14 LUFS-I (-15 to -13), true peak at most -1 dBTP, normal-volume dialogue, no clipping. Post audio correction preserves duration, voice, subtitle and video; neither audio isolation lock is relaxed. Raw opening stays silent; final mix only. No checkpoint or canon changed. Static audit only; actual loudness measured per generated output. |
 | Remaining | Actual JP speaking duration, voice identity, visual/audio quality and generator capacity require per-scene QC. Assets crop inspection is not proof of future render fidelity. No render started and no actual approved Arc1 start frame available. |
 Reproducible static checks: `python TOOLS/audit_arc01.py` (initial checkpoint assertions are deliberately strict for this version; later approved status changes require updated audit expectation). Manifest includes all active files except manifest itself. Archive exact head in LEGACY_ARCHIVE.md.

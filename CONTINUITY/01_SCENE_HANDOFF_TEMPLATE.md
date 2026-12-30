@@ -1,5 +1,5 @@
 # ARC01 scene handoff ledger
-Master 19.0.0 / Skill 5.0.0 / naskah V1.2. Complete with actual evidence; UNVERIFIED if unavailable. No legacy frame/status. 
+Master 19.0.1 / Skill 5.0.1 / naskah V1.2. Complete with actual evidence; UNVERIFIED if unavailable. No legacy frame/status. 
 - Target namespace/episode/scene/version: 
 - Owner explicit instruction/approval; previous status (LOCKED?):
 - Actual predecessor approved clip/file/version/date, exact last decoded PNG + sha256 (or approved E01S01 / OP01-A original anchor):
@@ -18,6 +18,7 @@ Master 19.0.0 / Skill 5.0.0 / naskah V1.2. Complete with actual evidence; UNVERI
 - Raw clean plate / post overlay actual, no blur/old audio:
 - Contact sheet 0–29s and keyframes/last decoded frame; play whole visual/audio; QC evidence timestamps:
 - Actual speech segment count/order/timing/speaker/JP/ID, no repetition/old audio, lip sync, voice identity:
+- Final audio LUFS-I / true peak (target -14 LUFS-I, max -1 dBTP), playback normal volume, dialogue intelligibility, music/SFX balance, clipping, justified scripted quiet beat or UNVERIFIED:
 - Visual continuity/camera/fight/weapon/scale/damage/skill/aura; PASS/PARTIAL/UNVERIFIED/FAIL with explanation:
 - Owner acceptance/date, LOCKED ONLY after approval; actual final PNG and updated state/ledger:
 - Next tentative target only on owner explicit instruction:

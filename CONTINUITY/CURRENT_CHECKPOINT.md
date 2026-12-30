@@ -1,5 +1,5 @@
 # CURRENT CHECKPOINT — ARC01
-Updated 30 December 2026 after owner-authorized canon sync. Master 19.0.0 / Skill 5.0.0 / naskah V1.2.
+Updated 30 December 2026 after owner-authorized canon sync. Master 19.0.1 / Skill 5.0.1 / naskah V1.2.
 - **Active project:** ARC01 Menara Iblis remake, separate namespace, 12 episodes ×12 scenes. All story and opening clips NOT_STARTED (no new render/approval evidence supplied for this canon). See SCENE_STATUS.tsv.
 - **Next story target:** ARC01/E01S01 — “Tanda di pohon”, only on explicit owner instruction. Opening can be produced separately only on request. Do not auto generate any scene. 
 - **Predecessor:** none for ARC01/E01S01. Use approved new forest/character design anchor, not old E01/E03 frame. No actual approved ARC01 predecessor PNG currently in repo. Do not invent one. S01 shows Rai/KARA symbol, Jin voice offscreen, Rai debut card as written. No fight/skill/aura; Jin no wound, practice wooden sword at start of arc; Rai real steel identity. Do not add another scene's audio.
